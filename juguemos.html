@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/imagenes/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <title>Proyecto-Final</title>
+</head>
+<body>
+  <header class="header-juguemos">
+    <nav class="navbar">
+      <a href="index.html" class="inicio">
+      <svg width="200" height="90">
+        <rect x="45" y="5" width="80" height="50" class="mon1" fill="#767a81de" stroke="#2F3645" stroke-width="2"></rect>
+        <rect x="50" y="10" width="70" height="40" class="mon2" fill="#000000" stroke="#2F3645" stroke-width="2"></rect>
+        <rect x="75" y="55" width="20" height="10" class="mon1" fill="#767a81de" strok="#2F3645" stroke-width="2"></rect>
+        <polygon points="50 70,120 70 ,130 80,40 80" fill="#767a81de" strok="#2F3645" stroke-width="2" class="mon1" stroke="#2F3645"></polygon>
+        <polygon points="55 72,115 72  ,122 78,48 78" fill="#000000" class="mon2" stroke="#2F3645"></polygon>
+        <line x1="55" y1="19" x2="100" y2="19" stroke="transparent" stroke-width="3" class="cod"></line>
+        <line x1="55" y1="24" x2="100" y2="24" stroke="transparent" stroke-width="3" class="cod"></line>
+        <line x1="55" y1="29" x2="70" y2="29" stroke="transparent" stroke-width="3" class="cod"></line>
+        <line x1="55" y1="33" x2="115" y2="33" stroke="transparent" stroke-width="3" class="cod"></line>
+        <line x1="55" y1="38" x2="115" y2="38" stroke="transparent" stroke-width="3" class="cod"></line>
+      </svg>
+      </a>
+      <ul>
+        <li><a href="historia.html">HISTORIA</a></li>
+        <li><a href="juguemos.html">JUGUEMOS</a></li>
+      </ul>
+    </nav>
+    <h1>JUGUEMOS UN POCO</h1>
+  </header>
+  <main>
+    <h2>Armemos el rompecabezas y veamos que imagen es...</h2>
+    <div class="rompecabezas">
+      <div class="piezas-contenedor" id="piezas-contenedor">
+        <img class="pieza" id="pieza1" ondragstart="drag(event)" draggable="true" src="assets/imagenes/rompe2.png" alt="pieza rompecabezas">
+        <img class="pieza" id="pieza2" ondragstart="drag(event)" draggable="true" src="assets/imagenes/Rompe1.png" alt="pieza rompecabezas">
+        <img class="pieza" id="pieza3" ondragstart="drag(event)" draggable="true" src="assets/imagenes/Rompe3.png" alt="pieza rompecabezas">
+      </div>
+      <div class="caja-contenedor">
+        <div class="caja" ondrop="drop(event)" ondragover="permitirDrop(event)">Arrastre y suelte la imagen aquí</div>
+        <div class="caja" ondrop="drop(event)" ondragover="permitirDrop(event)">Arrastre y suelte la imagen aquí</div>
+        <div class="caja" ondrop="drop(event)" ondragover="permitirDrop(event)">Arrastre y suelte la imagen aquí</div>
+      </div>
+    </div>
+    <button id="reiniciar">REINICIAR</button>
+    <div id="mensaje-rompecabezas"></div>
+  </main>
+  <footer>
+    <img class="logo" src="/assets/imagenes/logo.png" alt="logo">
+    <span>PROGRAMACIÓN E HISTORIA</span>
+    <span>Sitio con fines educativos - Creado por M.Victoria Lopez</span>
+  </footer>
+  <script src="animaciones.js"></script>
+  <script src="drag&drop.js"></script>
+</body>
+</html>

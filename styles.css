@@ -1,0 +1,259 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+}
+
+body {
+  text-align: center;
+  margin: 0;
+  width: 100vw;
+  font-family: 'Raleway', sans-serif;
+}
+
+.header-index {
+  height: 100vh;
+  background-image: url("/assets/imagenes/fondo.jpg");
+  background-size: cover;
+}
+
+.header-historia {
+  height: 70vh;
+  background-image: url("/assets/imagenes/historia-programacion.jpg");
+  background-size: cover;
+}
+
+.header-juguemos {
+  height: 70vh;
+  background-image: url("/assets/imagenes/img2.jpg");
+  background-size: cover;
+}
+
+.navbar {
+  padding: 1rem 2rem 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  width: 100vw;
+  top: 0;
+  z-index: 1;
+  transition: all 1s;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 1rem;
+  list-style-type: none;
+}
+
+.navbar .inicio {
+  max-width: 50px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 1.5em;
+  font-weight: 500;
+  text-shadow: 1px 1px gray, 2px 3px black;
+
+  &:hover {
+    text-shadow: none;
+  }
+}
+
+h1 {
+  position: relative;
+  top: 40%;
+  color: #ffffff;
+  font-size: 3.5rem;
+  font-weight: 400;
+  text-shadow: 2px 2px #808080, 6px 6px black;
+}
+
+main {
+  margin-top: 6rem;
+  margin-bottom: 10rem;
+}
+
+h2 {
+  font-size: 3rem;
+  margin-bottom: 5rem;
+  text-shadow: 1px 1px white, 2px 2px gray;
+  color: #2F3645;
+  font-weight: 500;
+}
+
+.flex-contenedor {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 1rem;
+  padding-inline: 1rem;
+}
+
+.ira-historia,
+.ira-juego {
+  max-width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  transition: all 2s;
+}
+
+.ira-historia {
+  transform: translateX(-200%);
+}
+
+.ira-juego {
+  transform: translateX(200%);
+}
+
+.historia-1-img {
+  transition: all 2s;
+  transform: translate(-150%, 100%);
+}
+
+.historia-1-div {
+  transition: all 2s;
+  transform: translate(150%, -25%) rotateY(-180deg);
+}
+
+.historia-2-img {
+  transition: all 2s;
+  transform: translate(150%, 100%);
+}
+
+.historia-2-div {
+  transition: all 2s;
+  transform: translate(-150%, -25%) rotateY(-180deg);
+}
+
+.historia-3-img {
+  transition: all 2s;
+  transform: translate(-150%, 100%);
+}
+
+.historia-3-div {
+  transition: all 2s;
+  transform: translate(150%, -25%) rotateY(-180deg);
+}
+
+
+
+.flex-contenedor p {
+  max-width: 70%;
+}
+
+.flex-contenedor a {
+  width: 70%;
+  padding-block: 0.5rem;
+}
+
+.link {
+  text-decoration: none;
+  background-color: #2F3645;
+  color: #ffffff;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4rem;
+  background-color: #2F3645;
+  color: #ffffff;
+
+  img+span {
+    font-weight: 700;
+    margin-inline: 4rem;
+    text-align: center;
+  }
+}
+
+.logo {
+  height: 80px;
+}
+
+.historia-1,
+.historia-2,
+.historia-3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  margin: 2rem 4rem 10rem 4rem;
+
+  img {
+    max-width: 50%;
+  }
+
+  p {
+    text-align: start;
+  }
+}
+
+.rompecabezas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.caja-contenedor,
+.piezas-contenedor {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: nowrap;
+}
+
+.caja {
+  width: 200px;
+  height: 350px;
+  background-color: grey;
+  border: 2px solid black;
+}
+
+#reiniciar {
+  margin-top: 2rem;
+  padding: 10px 100px;
+  border: none;
+  border-radius: 0px;
+  background-color: #2F3645;
+  color: #ffffff;
+  font-weight: 300;
+
+  &:hover {
+    cursor: pointer;
+  }
+}
+
+#mensaje-rompecabezas {
+  display: none;
+  font-size: 3rem;
+  margin: 2rem;
+  color: #2F3645;
+  font-weight: 400;
+  text-shadow: 1px 1px white, 2px 2px gray;
+}
+
+/*Animaciones*/
+
+.color2 {
+  background-color: #ffffff;
+
+  a {
+    color: black;
+    text-shadow: 1px 1px white, 2px 3px #2f3645;
+  }
+}
+
+.translateX {
+  transform: translateX(0);
+}
